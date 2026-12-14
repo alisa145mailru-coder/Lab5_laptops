@@ -1,0 +1,16 @@
+ASUS
+ROG Strix
+16
+129990
+Lenovo
+IdeaPad 3
+8
+45990
+Apple
+MacBook Air
+16
+119990
+HP
+Pavilion 15
+16
+57990
